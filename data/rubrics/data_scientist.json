@@ -1,0 +1,14 @@
+{
+  "role": "Data Scientist",
+  "scoring_weights": {
+    "technical_depth": 0.4,
+    "problem_solving": 0.3,
+    "communication": 0.2,
+    "role_fit": 0.1
+  },
+  "bias_adjustments": {
+    "speech_disfluency": -0.05,
+    "accent_variation": 0.0
+  },
+  "pass_threshold": 0.7
+}

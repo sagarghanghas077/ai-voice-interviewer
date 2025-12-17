@@ -1,0 +1,18 @@
+Role: Data Scientist
+
+Responsibilities:
+- Build machine learning models for business problems
+- Analyze structured and unstructured data
+- Communicate insights to stakeholders
+- Work closely with engineering teams
+
+Required Skills:
+- Python
+- Machine Learning
+- SQL
+- Statistics
+
+Evaluation Focus:
+- Problem-solving ability
+- Depth of ML understanding
+- Communication clarity

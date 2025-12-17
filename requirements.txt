@@ -1,0 +1,29 @@
+# Core backend
+fastapi
+uvicorn
+
+# Frontend
+streamlit
+requests
+
+# LLM + RAG
+langchain
+langchain-community
+langchain-ollama
+faiss-cpu
+sentence-transformers
+langchain-huggingface
+
+# ML / embeddings
+torch
+numpy
+
+# TTS (local voice)
+pyttsx3
+
+# PDF report generation
+reportlab
+
+# Utilities
+pydantic
+python-dotenv
